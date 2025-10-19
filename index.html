@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <!-- META -->
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Isaque Costa" />
+    <meta name="viewport" content="viewport-fit=auto, initial-scale=1" />
+
+    <!-- META CLIENT -->
+    <title>Storteia Aqui!</title>
+    <meta content="Storteia Aqui!" property="og:title" />
+    <meta name="description"
+        content="Ferramenta leve e prática para realizar sorteios de forma rápida, justa e transparente. Ideal para qualquer tipo de seleção." />
+    <meta
+        content="Ferramenta leve e prática para realizar sorteios de forma rápida, justa e transparente. Ideal para qualquer tipo de seleção."
+        property="og:description" />
+    <meta name="keywords"
+        content="ferramenta, qrcode, rápido e fácil, gerador, minimalista, design, simples, bonito, ideyou, ios, android, isaque costa" />
+
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#ff5356">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-touch-fullscreen" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="white">
+    <meta name="apple-mobile-web-app-title" content="Sorteia Aqui!">
+    <meta name="viewport"
+        content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0,viewport-fit=cover">
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" href="assets/images/icons/apple-icon-180.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/images/icons/favicon-64.png">
+    <link rel="icon" type="image/png" sizes="196x196" href="assets/images/icons/favicon-196.png">
+    <meta name="msapplication-square70x70logo" content="assets/images/icons/mstile-icon-128.png">
+    <meta name="msapplication-square150x150logo" content="assets/images/icons/mstile-icon-270.png">
+    <meta name="msapplication-square310x310logo" content="assets/images/icons/mstile-icon-558.png">
+    <meta name="msapplication-wide310x150logo" content="assets/images/icons/mstile-icon-558-270.png">
+
+    <!-- SPLASH -->
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-2048-2732.jpg"
+        media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-2732-2048.jpg"
+        media="(device-width: 1024px) and (device-height: 1366px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-1668-2388.jpg"
+        media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-2388-1668.jpg"
+        media="(device-width: 834px) and (device-height: 1194px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-1536-2048.jpg"
+        media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-2048-1536.jpg"
+        media="(device-width: 768px) and (device-height: 1024px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-1668-2224.jpg"
+        media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-2224-1668.jpg"
+        media="(device-width: 834px) and (device-height: 1112px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-1620-2160.jpg"
+        media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-2160-1620.jpg"
+        media="(device-width: 810px) and (device-height: 1080px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-1284-2778.jpg"
+        media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-2778-1284.jpg"
+        media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-1170-2532.jpg"
+        media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-2532-1170.jpg"
+        media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-1125-2436.jpg"
+        media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-2436-1125.jpg"
+        media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-1242-2688.jpg"
+        media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-2688-1242.jpg"
+        media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-828-1792.jpg"
+        media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-1792-828.jpg"
+        media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-1242-2208.jpg"
+        media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-2208-1242.jpg"
+        media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-750-1334.jpg"
+        media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-1334-750.jpg"
+        media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-640-1136.jpg"
+        media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+    <link rel="apple-touch-startup-image" href="assets/splash/apple-splash-1136-640.jpg"
+        media="(device-width: 320px) and (device-height: 568px) and (-webkit-device-pixel-ratio: 2) and (orientation: landscape)">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,700%7CPoppins:400,500" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.isaque.it/assets/css/main-styles.css" rel="stylesheet" />
+    <link href="https://cdn.isaque.it/assets/css/mobile-styles.css" rel="stylesheet" />
+
+    <style>
+        .menu {
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            z-index: 10 !important;
+        }
+
+        .menu .settings {
+            width: 100%;
+            min-height: 100%;
+            padding: 25px;
+        }
+
+        .btn.toggleMenu {
+            top: 15px;
+            right: 15px;
+            color: white;
+            position: fixed;
+            font-size: 150%;
+        }
+    </style>
+</head>
+
+<body class="bg-primary">
+    <button class="btn toggleMenu">#</button>
+    <div class="main-area">
+        <div class="menu d-none bg-primary">
+            <div class="settings">
+                <div class="row">
+                    <div class="col-12 form-group">
+                        <label class="text-bold">Nº min</label>
+                        <input type="number" inputmode="numeric" class="form-control text-center" name="min" value="1">
+                    </div>
+                    <div class="col-12 form-group">
+                        <label class="text-bold">Nº max</label>
+                        <input type="number" inputmode="numeric" class="form-control text-center" name="max"
+                            value="100">
+                    </div>
+                    <div class="col-12 form-group">
+                        <label class="text-bold">Duração (animação em secs)</label>
+                        <input type="number" inputmode="numeric" class="form-control text-center" name="secs" value="2">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <span class="mb-5">
+            <h2>Me Sorteia!</h2>
+            <h6>Para ajustar os parâmetros <br>clica em # no canto superior. ;)</h6>
+        </span>
+        <h1 class="text-bold my-5" data-tilt data-tilt-scale="1.2">?</h1>
+        <button class="btn" style="font-size: 150%;" onclick="sortear()">Sortear Agora!</button>
+    </div>
+    <!-- ============================================================== -->
+    <!-- NOTIFICATION -->
+    <!-- ============================================================== -->
+    <div id="install-prompt" class="app-notbar text-info border-info border-top bg-white d-none">
+        <img class="pointer" src="assets/images/system-icon.svg" alt="IdeYou - Acelerando Ideias!" />
+        <a href="#" class="text-info text-bold pointer">Instale o App!</a>
+        <i class="mdi mdi-close text-faded m-0 p-3">x</i>
+    </div>
+    <!--===============================================================================================-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tilt.js/1.2.1/tilt.jquery.min.js"></script>
+    <script src="https://cdn.isaque.it/libs/ideyou-qrcode/gist.js"></script>
+    <script src="assets/main.js"></script>
+    <script src="assets/app.js"></script>
+    <!--===============================================================================================-->
+
+</body>
+
+</html>
